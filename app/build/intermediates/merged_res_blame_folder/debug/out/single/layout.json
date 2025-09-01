@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "blechat.bambangp.vercel.app-mergeDebugResources-36:/layout/dialog_about.xml",
+        "source": "blechat.bambangp.vercel.app-main-39:/layout/dialog_about.xml"
+    },
+    {
+        "merged": "blechat.bambangp.vercel.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "blechat.bambangp.vercel.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/bambangpujiharyowicaksono/.gradle/daemon/8.5/blechat.bambangp.vercel.app-mergeDebugResources-36:/layout/item_message.xml",
+        "source": "/Users/bambangpujiharyowicaksono/.gradle/daemon/8.5/blechat.bambangp.vercel.app-main-39:/layout/item_message.xml"
+    },
+    {
+        "merged": "/Users/bambangpujiharyowicaksono/.gradle/daemon/8.5/blechat.bambangp.vercel.app-mergeDebugResources-36:/layout/dialog_about.xml",
+        "source": "/Users/bambangpujiharyowicaksono/.gradle/daemon/8.5/blechat.bambangp.vercel.app-main-39:/layout/dialog_about.xml"
+    },
+    {
+        "merged": "/Users/bambangpujiharyowicaksono/.gradle/daemon/8.5/blechat.bambangp.vercel.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "/Users/bambangpujiharyowicaksono/.gradle/daemon/8.5/blechat.bambangp.vercel.app-main-39:/layout/activity_main.xml"
+    }
+]

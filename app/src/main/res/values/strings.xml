@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BLE Chat</string>
+    <string name="permission_required">Bluetooth permissions are required</string>
+    <string name="enable_bluetooth">Please enable Bluetooth</string>
+    <string name="message_sent">Message sent</string>
+    <string name="type_message">Type your message...</string>
+    <string name="send">Send</string>
+    <string name="message_type">Type:</string>
+    <string name="select_peer">To:</string>
+    <string name="no_peers_available">No peers connected</string>
+    <string name="encryption_enabled">End-to-end encrypted</string>
+    <string name="peer_info">Peer: %1$s (ID: %2$s)</string>
+    <string name="broadcast_message">Broadcast</string>
+    <string name="private_message">Private</string>
+    <string name="connected_peers">Connected Peers</string>
+    <string name="scanning">Scanning for peers...</string>
+    <string name="about">About</string>
+</resources>

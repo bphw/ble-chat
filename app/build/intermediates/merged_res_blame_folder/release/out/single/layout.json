@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "blechat.bambangp.vercel.app-mergeReleaseResources-36:/layout/dialog_about.xml",
+        "source": "blechat.bambangp.vercel.app-main-38:/layout/dialog_about.xml"
+    },
+    {
+        "merged": "blechat.bambangp.vercel.app-mergeReleaseResources-36:/layout/item_message.xml",
+        "source": "blechat.bambangp.vercel.app-main-38:/layout/item_message.xml"
+    },
+    {
+        "merged": "blechat.bambangp.vercel.app-mergeReleaseResources-36:/layout/activity_main.xml",
+        "source": "blechat.bambangp.vercel.app-main-38:/layout/activity_main.xml"
+    }
+]
